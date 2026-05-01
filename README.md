@@ -1,3 +1,5 @@
+![Verosight Logo](./plugins/verosight/assets/logo.jpg)
+
 # Verosight Plugin for Cursor
 
 **A Cursor Marketplace plugin providing AI-powered social intelligence directly in your IDE.**

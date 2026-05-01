@@ -99,7 +99,7 @@ plugins/verosight/
 │   │   └── tsconfig.json
 │   └── onActivate.sh       ← Activation hook
 └── assets/
-    └── logo.svg            ← Plugin icon
+    └── logo.jpg            ← Plugin marketplace icon
 ```
 
 ---
