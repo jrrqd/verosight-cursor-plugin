@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="240" fill="#0A0A0A"/>
+  <circle cx="256" cy="256" r="220" fill="none" stroke="#1A1A2E" stroke-width="8"/>
+  
+  <!-- Outer orbit ring -->
+  <circle cx="256" cy="256" r="180" fill="none" stroke="#3B82F6" stroke-width="3" stroke-dasharray="40 20" opacity="0.6"/>
+  
+  <!-- Inner orbit ring -->
+  <circle cx="256" cy="256" r="130" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-dasharray="20 15" opacity="0.5"/>
+  
+  <!-- Central V shape (stylized eye/lightning) -->
+  <path d="M180 160 L256 280 L332 160" stroke="#3B82F6" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M195 175 L256 275 L317 175" stroke="#60A5FA" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  
+  <!-- Dot on left orbit -->
+  <circle cx="76" cy="256" r="14" fill="#3B82F6"/>
+  
+  <!-- Dot on right orbit -->
+  <circle cx="436" cy="256" r="14" fill="#8B5CF6"/>
+  
+  <!-- Top orbit dot -->
+  <circle cx="256" cy="76" r="10" fill="#60A5FA"/>
+  
+  <!-- Bottom orbit dot -->
+  <circle cx="256" cy="436" r="10" fill="#8B5CF6"/>
+  
+  <!-- Small accent dots -->
+  <circle cx="130" cy="130" r="6" fill="#3B82F6" opacity="0.7"/>
+  <circle cx="382" cy="382" r="6" fill="#8B5CF6" opacity="0.7"/>
+  <circle cx="382" cy="130" r="5" fill="#60A5FA" opacity="0.5"/>
+  <circle cx="130" cy="382" r="5" fill="#3B82F6" opacity="0.5"/>
+</svg>

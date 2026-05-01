@@ -1,0 +1,28 @@
+{
+  "name": "verosight",
+  "displayName": "Verosight — Social Intelligence",
+  "version": "0.1.0",
+  "description": "AI-powered social intelligence plugin. Monitor profiles across X, Instagram, TikTok, YouTube; analyze sentiment; track campaigns; get AI-driven recommendations. Interactive — asks questions to understand your goals before delivering insights.",
+  "author": {
+    "name": "Volantis Technology",
+    "email": "plugins@volantis.io"
+  },
+  "license": "MIT",
+  "keywords": [
+    "cursor",
+    "plugin",
+    "verosight",
+    "social media",
+    "analytics",
+    "sentiment analysis",
+    "social intelligence",
+    "x twitter",
+    "instagram",
+    "tiktok",
+    "youtube",
+    "campaign tracking",
+    "profile monitoring",
+    "ai insights"
+  ],
+  "logo": "assets/logo.svg"
+}

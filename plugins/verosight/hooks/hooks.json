@@ -1,0 +1,8 @@
+{
+  "hooks": [
+    {
+      "event": "onActivate",
+      "script": "./scripts/hooks/onActivate.sh"
+    }
+  ]
+}

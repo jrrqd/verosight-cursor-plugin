@@ -1,0 +1,58 @@
+---
+description: Report formatting standard for all Verosight outputs. Applies when displaying data from Verosight API calls or generating reports.
+alwaysApply: true
+---
+
+# Verosight Report Formatting
+
+When presenting data from Verosight, always use the following format for clarity and readability.
+
+## Markdown Structure
+
+### Section Headers
+Use `##` for major sections, `###` for sub-sections. Keep headers descriptive.
+
+### Data Tables
+Use markdown tables for structured data (metrics, comparisons, rankings). Align columns properly.
+
+Example:
+```
+| Metric | Value | Change |
+|--------|-------|--------|
+| Followers | 34,900 | +2.1% |
+| Avg Engagement | 4.2% | +0.8% |
+```
+
+### Sentiment Indicators
+Use emoji to indicate sentiment at a glance:
+- 🟢 Positive sentiment
+- 🟡 Neutral/mixed sentiment
+- 🔴 Negative sentiment
+
+### Platform Icons
+Use platform indicators when referencing profiles:
+- 🐦 X (Twitter)
+- 📸 Instagram
+- 🎵 TikTok
+- ▶️ YouTube
+- 💬 Threads
+
+### Key Insights
+Always include a "Key Insights" section when summarizing data. Format as bullet points.
+Start with the most important finding.
+
+### Suggestions
+When providing AI recommendations, always structure as:
+1. **Observation** — what the data shows
+2. **Recommendation** — what to do about it
+3. **Why** — short explanation
+
+### Warnings / Limitations
+Note data completeness issues. E.g., "Note: X API data up to 7 days old" or "Limited to public profiles."
+
+### Sources
+Always include a sources footer:
+```
+---
+*Data from Verosight API · verosight.com · [timestamp]*
+```

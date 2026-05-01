@@ -1,0 +1,13 @@
+{
+  "name": "volantis",
+  "owner": {
+    "name": "Volantis Technology"
+  },
+  "plugins": [
+    {
+      "name": "verosight",
+      "source": "./plugins/verosight",
+      "description": "AI-powered social intelligence plugin for Cursor. Monitor profiles, analyze sentiment, track campaigns, and get AI-driven recommendations from X, Instagram, TikTok, YouTube, and more."
+    }
+  ]
+}

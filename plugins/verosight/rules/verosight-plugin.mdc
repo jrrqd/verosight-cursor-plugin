@@ -1,0 +1,39 @@
+---
+description: Verosight plugin awareness — always active when this plugin is installed. Provides context about Verosight's capabilities so Cursor knows when and how to use this plugin.
+alwaysApply: true
+---
+
+# Verosight Plugin
+
+Verosight is an AI-first social intelligence platform connecting to X (Twitter), Instagram, TikTok, YouTube, Threads, and news portals.
+
+## What this plugin does
+
+- **Profile monitoring** — Track any public profile across platforms. Auto-collect posts, comments, and interactions.
+- **Sentiment analysis** — Analyze how the internet feels about a topic, brand, person, or event.
+- **Campaign analytics** — Measure engagement, reach, and impact of social campaigns.
+- **Trending discovery** — Find what's gaining traction by platform and category.
+- **Semantic search** — Search posts and profiles by meaning, not just keywords.
+- **AI recommendations** — Get actionable suggestions on what to build based on real social data.
+- **Report generation** — Export structured intelligence reports in markdown or CSV.
+
+## When to activate
+
+Activate this plugin when:
+- User mentions social media, social analytics, or social intelligence
+- User asks about a brand, person, competitor, or topic's online presence
+- User wants to track, monitor, or analyze social profiles or campaigns
+- User asks for sentiment, engagement, or trend data
+- User wants to build something with social media data
+- User references Verosight or verosight.com
+
+## How to use
+
+1. User invokes a command (e.g., `/analyze`, `/track-profile`, `/campaign-check`, `/generate-report`)
+2. The verosight-concierge agent will ask interactive questions to understand the user's goals
+3. MCP tools fetch data from the Verosight API using the user's API key
+4. Data is presented as formatted insights with suggestions on what to build
+
+## API Key setup
+
+On first use, the plugin will ask the user to provide their Verosight API key. The key is stored in the user's environment as `VEROSIGHT_API_KEY`. Get your key at https://verosight.com
